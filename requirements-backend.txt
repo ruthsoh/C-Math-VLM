@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+pillow
+numpy
+python-multipart
+pwdlib[argon2]
+python-dotenv
+pymupdf
